@@ -1,0 +1,17 @@
+{
+  "name": "novusphere-mern-project",
+  "version": "1.0.0",
+  "description": "Novusphere - Smart Job Portal & AI Resume Analyzer built with MERN Stack",
+  "scripts": {
+    "server": "node server/server.js",
+    "client": "cd client && npm run dev",
+    "seed": "node server/seed.js",
+    "install:server": "cd server && npm install",
+    "install:client": "cd client && npm install",
+    "install-all": "cd server && npm install && cd ../client && npm install",
+    "test:e2e": "node test_e2e.js"
+  },
+  "keywords": ["mern", "job-portal", "resume-analyzer", "react", "node", "express", "mongodb"],
+  "author": "",
+  "license": "ISC"
+}
